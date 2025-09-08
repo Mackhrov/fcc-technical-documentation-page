@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body{
   margin:25px 0px;
   text-align: center;
@@ -78,4 +79,139 @@ input::placeholder,select{
   border: 3px solid black;
   border-radius: 15px;
   cursor: pointer;
+=======
+
+  border: 2px solid #22222E;
+  border-radius: 10px;
+  background-color: #E9E9E9;
+  transition: background-color 1s ease;
+}
+
+.nav-link:focus {
+  color: #ADA9BA;
+  background-color: #22222E;
+}
+
+.nav-link:hover {
+  color: #E9E9E9;
+  background-color: #22222E;
+  border-color: #E9E9E9;
+}
+
+
+.nav-link:active {
+  color: #706F8E;
+}
+
+#navbar ul{
+  padding: 0;
+}
+
+#navbar li{
+  padding: 10px;
+  list-style: none;
+}
+
+
+
+#div_sections{ 
+  margin: 0; 
+  padding: 5px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+ .main-section{
+  scroll-margin-top: 25vh;
+  margin-top: 50vh;
+  border-radius: 10px;
+  background-color: #393A5A;
+  color:#E9E9E9;
+  padding: 10px;
+  }
+
+ 
+
+.main-section img{
+  display: block;
+  width: 50vh;
+  margin: 0 auto;
+}
+
+
+.example-img{
+  text-align: center;
+}
+
+#div_sections .main-section:first-child{
+    width: 60vh;
+    margin: 50px auto;
+    padding-top: 0;
+    padding-bottom: 50px;
+  }
+
+  #div_sections .main-section:last-child{
+    margin-top: 65vh;
+  }
+
+.prog_lang_name{
+  padding-right: 25px;
+  background-color: #706F8E;
+  border-top-left-radius: 10px;
+  padding-left: 10px;
+}
+
+pre{
+  background-color: #22222E;
+  border-radius: 10px;
+}
+
+@media (max-width:600px){
+
+  html{
+    font-size: 14px;
+    overflow: auto;
+    
+  }
+  h1{
+    font-size: 1.4em;
+  }
+  h2{
+    font-size: 1.3em;
+  }
+   #navbar{
+    display: inline-block;
+    width: 100%;
+    height: 125px;
+    border-bottom: 2px solid #22222E;
+    border-right: none;
+    padding-bottom: 100px;
+}
+  #navbar li{
+    display: inline-block;
+    padding: 5px;
+}
+  .nav-link{
+    padding: 1px 5px ;    
+  }
+
+  .main-section img{
+    width: 30vh;
+}
+
+  #div_sections .main-section:first-child{
+    width: auto;
+  }
+
+  .main-section{
+    scroll-margin-top: 30vh;
+    margin-top: 5vh;
+  }
+
+  #div_sections .main-section:last-child{
+    margin-top: 5vh;
+  }
+>>>>>>> ab268cb (first commit)
 }

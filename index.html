@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<<<<<<< HEAD
   <head>
     <title>Form</title>
     <meta charset="UTF-8">
@@ -59,6 +60,117 @@ The form on the site was created for the purpose of training.</p>
           <input id="submit" type="submit" value="Submit"></input>
         </fieldset>
       </form>
+=======
+<head>
+  <title>CSS-Positioning</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+  <body>
+    <main id="main-doc">
+      <header id="page-headline">
+        <h1>CSS-Positioning</h1>
+      </header>
+      <nav id="navbar">
+          <header id="navbar-headline"><h2>Positioning</h2></header>
+          <ul>
+            <li><a href="#Example_positions_CSS" class="nav-link">Example positions CSS</a></li>
+              
+            <li><a href="#Position_piroperty" class="nav-link">Position Piroperty</a></li>
+
+            <li><a href="#Static_positioning" class="nav-link">Static positioning</a></li>
+
+            <li><a href="#Relative_positioning" class="nav-link">Relative positioning</a></li>
+
+            <li><a href="#Absolute_positioning" class="nav-link">Absolute positioning</a></li>
+
+            <li><a href="#Fixed_positioning" class="nav-link">Fixed positioning</a></li>
+
+            <li><a href="#Sticky_positioning" class="nav-link">Sticky positioning</a></li>
+          </ul>
+      </nav>
+      <div id="div_sections">
+
+        <section id="Example_positions_CSS" class="main-section">
+          <header><h3 class="example-img">Example positions CSS</h3></header>
+          <img src="https://codefinity-content-media.s3.eu-west-1.amazonaws.com/code-1/advanced+css+techniques/positioning+section/positioning+items+version+3.png" alt="Example positions CSS">
+        </section>
+
+        <section id="Position_piroperty" class="main-section">
+            <header><h3>Position Piroperty</h3></header>
+            <p>The position property specifies the type of positioning method used for an element</p>
+            <p>There are five different position values:</p>
+            <ul class="ul_position">
+              <li>static</li>
+              <li>relative</li>
+              <li>absolute</li>
+              <li>fixed</li>
+              <li>sticky</li>
+            </ul>
+            <p>Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. They also work differently depending on the position value.</p>
+        </section>
+        
+        <section id="Static_positioning" class="main-section">
+          <header><h3>Static positioning</h3></header>
+          <p>HTML elements are positioned static by default. Static positioned elements are not affected by the top, bottom, left, and right properties.</p>
+            <pre><span class="prog_lang_name">CSS</span>
+              <code>
+    position: static;
+              </code>
+            </pre>
+          <p>An element with position static is not positioned in any special way; it is always positioned according to the normal flow of the page</p>
+        </section>
+
+
+        <section id="Relative_positioning" class="main-section">
+          <header><h3>Relative positioning</h3></header>
+          <p>An element with position relative is positioned relative to its normal position.</p>
+            <pre><span class="prog_lang_name">CSS</span>
+              <code>
+  position: relative;
+              </code>
+            </pre>
+            <p>Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position. Other content will not be adjusted to fit into any gap left by the element.</p>
+        </section>
+
+        <section id="Absolute_positioning" class="main-section">
+          <header><h3>Absolute positioning</h3></header>
+          <p>An element with position absolute is positioned relative to the nearest positioned ancestor (instead of positioned relative to the viewport, like fixed). However; if an absolute positioned element has no positioned ancestors, it uses the document body, and moves along with page scrolling.</p>
+          <pre><span class="prog_lang_name">CSS</span>
+              <code>
+  position: absolute;
+              </code>
+            </pre>
+          <p class="p_note"><strong>Note:</strong> Absolute positioned elements are removed from the normal flow, and can overlap elements.</p>
+        </section>
+
+        <section id="Fixed_positioning" class="main-section">
+          <header><h3>Fixed positioning</h3></header>
+          <p>An element with position: fixed; is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled. The top, right, bottom, and left properties are used to position the element.A fixed element does not leave a gap in the page where it would normally have been located.</p>
+          <pre><span class="prog_lang_name">CSS</span>
+              <code>
+  position: fixed;
+              </code>
+            </pre>
+          <p>Notice the fixed element in the lower-right corner of the page.</p>
+        </section>
+
+        <section id="Sticky_positioning" class="main-section">
+          <header><h3>Sticky positioning</h3></header>
+          <p>An element with position sticky is positioned based on the user's scroll position. A sticky element toggles between relative and fixed, depending on the scroll position. It is positioned relative until a given offset position is met in the viewport - then it "sticks" in place (like position:fixed).</p>
+          <pre><span class="prog_lang_name">CSS</span>
+              <code>
+  position: sticky;
+              </code>
+            </pre>
+            <p class="p_note"><strong>Note:</strong> You must specify at least one of top, right, bottom or left for sticky positioning to work.</p>
+        </section>
+      </div>
+>>>>>>> ab268cb (first commit)
     </main>
   </body>
 </html>
