@@ -1,86 +1,44 @@
-<<<<<<< HEAD
+html{
+  overflow: hidden;
+  min-width: 300px;
+}
+
 body{
-  margin:25px 0px;
+  margin: 0;
+  padding: 0;
+  font-family: "Exo 2", sans-serif;
+  color: #22222E;
+}
+
+#page-headline{
+  padding: 1px;
   text-align: center;
-  min-width: auto;
-  font-size: 18px;
-  background-color: rgb(200, 200, 200);
-  font-family: cursive;
-  
+  border-bottom: 2px solid #22222E;
+  background-color: #ADA9BA;
 }
 
 
-
-fieldset{
-  display:inline-block;
-  border: 5px solid black;
-  border-radius: 15px;
-  background-color: white;
+#navbar{
+  position: sticky;
+  height: 100vh;
+  top: 0;
+  float: left;
+  width: 30vh;
+  background-color: #ADA9BA;
+  text-align: center;
+  border-right: 2px solid #22222E;
+  padding: 0;
+  margin: 0;
 }
 
-
-#name-label,#email-label,#phone-label,#number-label{
-  display:block;
-  text-align: left;
-  margin-left: 55px;
-} 
-
-#name,#email,#phone,#number{
-  width: 67%;
-  border: 3px solid black;
-  border-radius: 6px;
-  
-}
-
-input[type=text],input[type="number"],input[type="email"],textarea,input[type="submit"]{
-  font-family: cursive;
-  font-size: 18px;
-}
-input::placeholder,select{
-  font-family: cursive;
-  font-size: 18px;
-}
-
-#dropdown,#contact,#data{
+.nav-link{
   display: block;
-  text-align: left;
-}
-
-#dropdown{
-  cursor: pointer;
-  border: 3px solid black;
-  border-radius: 15px;
-}
-
-#check_1,#check_2,#radio_1,#radio_2{
-  display: block;
-  margin-left: 70px;
-  margin-top: -17px;
-  cursor: pointer;
-}
-
-#feedback{
-  min-width: auto;
-  max-width: 250px;
-  min-height: 18px;
-  max-height: 50px;
   width: 100%;
-  border: 3px solid black;
-  border-radius: 15px;
-}
-
-#form,#option,#contact,#data,#text-feedback{
-  padding: 15px 0px;
-}
-
-#submit{
-  color: white;
-  background-color: black;
-  border: 3px solid black;
-  border-radius: 15px;
-  cursor: pointer;
-=======
-
+  height: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  text-decoration: none;
+  color: #22222E;
   border: 2px solid #22222E;
   border-radius: 10px;
   background-color: #E9E9E9;
@@ -213,5 +171,4 @@ pre{
   #div_sections .main-section:last-child{
     margin-top: 5vh;
   }
->>>>>>> ab268cb (first commit)
 }
